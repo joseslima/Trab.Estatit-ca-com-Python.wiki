@@ -1,4 +1,3 @@
 
 |*Nome do Fluxo de Evento Normal*|*Descrição*|
-|Incluir Novo Titular|1- Atendente Informa Dados do Titular
-2 - Se cliente desejar incluir dependentes, realizar fluxo de evento normal "Incluir Dependente"|
+|Incluir Novo Titular|1. Atendente Informa Dados do Titular 2. Se cliente desejar incluir dependentes, realizar fluxo de evento normal "Incluir Dependente"|
